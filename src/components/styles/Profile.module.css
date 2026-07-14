@@ -1,0 +1,123 @@
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0a0a0f;
+    padding: 24px;
+}
+
+.card {
+    background: #15151f;
+    border-radius: 16px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    text-align: center;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6c5ce7, #a855f7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 auto 20px;
+}
+
+.card h2 {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 1rem;
+    margin-bottom: 24px;
+}
+
+.logoutBtn {
+    padding: 12px 32px;
+    background: #dc2626;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.logoutBtn:hover {
+    background: #b91c1c;
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    color: #6c5ce7;
+    font-size: 0.95rem;
+    margin-top: 12px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+/* Статистика */
+.stats {
+    margin: 24px 0 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    text-align: left;
+}
+
+.stats h3 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.statItem {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+.statItem:last-of-type {
+    border-bottom: none;
+}
+
+.statValue {
+    color: #6c5ce7;
+    font-weight: 600;
+}
+
+.refreshBtn {
+    margin-top: 16px;
+    padding: 8px 20px;
+    background: rgba(108, 92, 231, 0.15);
+    color: #6c5ce7;
+    border: 1px solid rgba(108, 92, 231, 0.2);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.refreshBtn:hover {
+    background: rgba(108, 92, 231, 0.25);
+}

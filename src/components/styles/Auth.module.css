@@ -1,0 +1,81 @@
+.auth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0a0a0f;
+    padding: 24px;
+}
+
+.card {
+    background: #15151f;
+    border-radius: 16px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    color: #6c5ce7;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.card h2 {
+    color: #fff;
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.card input {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 16px;
+    transition: border-color 0.3s;
+}
+
+.card input:focus {
+    outline: none;
+    border-color: #6c5ce7;
+}
+
+.card input::placeholder {
+    color: #555;
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 14px;
+    background: #6c5ce7;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.submitBtn:hover {
+    background: #5a4bd1;
+}
+
+.switchBtn {
+    background: none;
+    border: none;
+    color: #6c5ce7;
+    font-size: 0.9rem;
+    margin-top: 16px;
+    width: 100%;
+    text-align: center;
+    padding: 0;
+}

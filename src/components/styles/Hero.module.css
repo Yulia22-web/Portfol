@@ -1,0 +1,76 @@
+.hero {
+    padding: 140px 0 80px;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.content {
+    text-align: center;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(108, 92, 231, 0.15);
+    color: #6c5ce7;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #fff 0%, #6c5ce7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 16px;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #aaa;
+    max-width: 600px;
+    margin: 0 auto 32px;
+}
+
+.icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 36px;
+}
+
+.icons span {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: #ccc;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.btnPrimary {
+    display: inline-block;
+    padding: 14px 40px;
+    background: #6c5ce7;
+    color: #fff;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.3s;
+    font-size: 1rem;
+}
+
+.btnPrimary:hover {
+    background: #5a4bd1;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+}

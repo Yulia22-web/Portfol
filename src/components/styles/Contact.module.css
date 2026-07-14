@@ -1,0 +1,41 @@
+.contact {
+    padding: 80px 0;
+    background: #111118;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    min-width: 250px;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.item:hover {
+    background: rgba(108, 92, 231, 0.08);
+}
+
+.item span {
+    font-size: 1.5rem;
+}
+
+.item a {
+    color: #fff;
+    font-size: 1.05rem;
+    transition: color 0.3s;
+}
+
+.item a:hover {
+    color: #6c5ce7;
+}

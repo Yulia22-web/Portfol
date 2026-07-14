@@ -1,0 +1,43 @@
+.faq {
+    padding: 80px 0;
+}
+
+.list {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 16px 0;
+}
+
+.question {
+    width: 100%;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    transition: color 0.3s;
+}
+
+.question:hover {
+    color: #6c5ce7;
+}
+
+.icon {
+    font-size: 1.5rem;
+    color: #6c5ce7;
+    margin-left: 16px;
+}
+
+.answer {
+    padding: 12px 0 4px;
+    color: #aaa;
+    font-size: 0.95rem;
+}

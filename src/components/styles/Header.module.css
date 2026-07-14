@@ -1,0 +1,120 @@
+.header {
+    padding: 16px 0;
+    background: rgba(10, 10, 15, 0.85);
+    backdrop-filter: blur(12px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #fff;
+    letter-spacing: -0.5px;
+}
+
+.navLinks {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    align-items: center;
+}
+
+.navLinks a {
+    color: #aaa;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+
+.navLinks a:hover {
+    color: #fff;
+}
+
+.loginBtn {
+    background: #6c5ce7;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.loginBtn:hover {
+    background: #5a4bd1;
+}
+
+.profileBtn {
+    background: transparent;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.profileBtn:hover {
+    border-color: #6c5ce7;
+    background: rgba(108, 92, 231, 0.1);
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    padding: 5px;
+}
+
+.burger span {
+    width: 25px;
+    height: 2px;
+    background: #fff;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: flex;
+    }
+
+    .navLinks {
+        display: none;
+        flex-direction: column;
+        gap: 16px;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: #0a0a0f;
+        padding: 30px 24px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .navLinks.open {
+        display: flex;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logoImg {
+    height: 32px;        /* подберите под свой размер */
+    width: auto;
+    display: block;
+}
